@@ -22,23 +22,23 @@ DataPackName/
 ```
 
 To understand the structure of a data pack, you need to know the following:
-### DataPackName:
+### DataPackName
 The name of your data pack (e.g., `MyTipsPack`).
 
-### your_namespace:
+### your_namespace
 The namespace of your data pack (e.g., `mytips`). The namespace is a unique identifier for your data pack, must be lowercase, and can only contain letters, numbers, and underscores. 
 <br><br>Please, do not use the `minecraft` or other mod namespaces.
 <br><br>You data pack can have multiple namespaces, but it is recommended to use only one. For example, if you want to create a vanilla like tips data pack with multiple categories, you can create multiple folders named `vanilla_creative`, `vanilla_survival`, or `minecraft_pvp`, `mytips_quest`, etc.
 
-### tips:
+### tips
 The folder where you will store your tips.
 
-### JSON files:
+### JSON files
 Each tip is stored in a JSON file. The file name is the tip's name, and the content is the tip's text. The file name must be unique and must not contain spaces or special characters.
 
-For more information about tip structure, see the [Tip Structure](Tip-Structure.md) page.
+For more information about tip structure, see the [Tip Structure](Tip-Structure) page.
 
-### pack.mcmeta:
+### pack.mcmeta
 The file that contains the data pack's metadata. This file is required for the data pack to work. The content of this file is as follows:
 
 ```json
