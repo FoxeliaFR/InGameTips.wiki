@@ -51,7 +51,7 @@ The translations object contains the translations of the tip in different langua
 | French   | fr_fr |
 | Occitan  | oc_fr |
 
-## Frequently Asked Questions
+# Frequently Asked Questions
 
 ### Am I required to support the English language?
 
